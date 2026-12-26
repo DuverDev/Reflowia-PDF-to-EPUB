@@ -23,7 +23,6 @@ Desarrollado por **DMDev Labs** — [dmdevlabs.com](https://dmdevlabs.com). Grat
 - `server.py`: API local Flask para selección nativa de carpetas/archivos, barra de carga y conversión con cálculo de tiempo estimado.
 - `converter.py`: Motor de extracción `PyMuPDF`, limpieza heurística `TextReflowProcessor` y empaquetador universal `KindleEpubBuilder`.
 - `templates/index.html`: Interfaz gráfica SPA ligera con soporte de temas Oscuro/Claro e idioma Español/Inglés.
-- `ia/`: Documentación técnica de arquitectura y bitácora de desarrollo.
 
 ## Descargas y verificación
 
